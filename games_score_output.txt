@@ -1,0 +1,9 @@
+#Output
+
+Enter the player's name: zameer
+Enter the number of games played: 110
+Enter the total score achieved: 2005
+Player: zameer
+Games Played: 110
+Total Score: 2005
+Average Score: 18.227272727272727
